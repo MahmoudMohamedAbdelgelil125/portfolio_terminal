@@ -12,24 +12,24 @@ export const portfolioData = {
     "high-performance systems and RESTful APIs.",
     "I turn complex problems into elegant, maintainable solutions.",
   ],
-  stack: ["Python", "Django", "FastAPI", "Node.js", "PostgreSQL", "Redis", "Docker", "AWS", "RabbitMQ", "Celery", "GraphQL"],
+  stack: ["Python", "C#", "ASP.NET Core", "Django", "FastAPI", "PostgreSQL", "SQL Server", "Redis", "Docker", "AWS", "Firebase"],
 
   skills: [
     {
       category: "Languages",
-      items: ["Python", "JavaScript", "TypeScript", "SQL", "Bash"],
+      items: ["Python", "C#", "JavaScript", "TypeScript", "SQL", "Bash"],
     },
     {
       category: "Frameworks",
-      items: ["Django", "Django REST Framework", "FastAPI", "Node.js / Express", "Celery"],
+      items: ["ASP.NET Core", "Entity Framework", "Django", "FastAPI", "Node.js / Express", "Celery"],
     },
     {
       category: "Databases",
-      items: ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Elasticsearch"],
+      items: ["PostgreSQL", "SQL Server", "MySQL", "MongoDB", "Redis", "SQLite"],
     },
     {
       category: "DevOps & Cloud",
-      items: ["Docker", "AWS (EC2, S3, RDS)", "GitHub Actions", "Nginx", "Linux"],
+      items: ["Docker", "AWS (EC2, S3, RDS)", "Firebase", "GitHub Actions", "Nginx", "Linux"],
     },
     {
       category: "Messaging",
@@ -43,59 +43,51 @@ export const portfolioData = {
 
   projects: [
     {
-      name: "ecommerce-api",
+      name: "Quran Application",
       description:
-        "Full-featured e-commerce backend with product management, order processing, payment integration, and async task handling via Celery. Includes JWT auth, rate limiting, and admin dashboard APIs.",
-      tags: ["Django", "PostgreSQL", "Redis", "Celery"],
+        "Comprehensive backend RESTful API providing access to complete Quran data. Features advanced search capabilities across Arabic and English text, bookmark management, and reading history tracking for all 114 Surahs.",
+      tags: ["ASP.NET Core 8", "Entity Framework", "SQLite", "REST API"],
       github: "https://github.com/MahmoudMohamedAbdelgelil125",
     },
     {
-      name: "realtime-chat-service",
+      name: "GradeA — LMS Platform",
       description:
-        "Scalable real-time messaging service supporting multiple chat rooms, direct messaging, and presence tracking. Uses WebSocket connections with Redis pub/sub for message broadcasting across instances.",
-      tags: ["FastAPI", "WebSockets", "Redis", "Docker"],
+        "Full-featured Learning Management System supporting multi-role authentication (students, instructors, administrators). Implements complex business logic for course enrollment, grade calculation, and academic record management.",
+      tags: ["ASP.NET Core MVC", "SQL Server", "Identity Framework", "Authorization"],
       github: "https://github.com/MahmoudMohamedAbdelgelil125",
     },
     {
-      name: "task-management-system",
+      name: "LectureRAG — AI Retrieval",
       description:
-        "Project and task management API with team collaboration features, real-time notifications, file attachments via S3, and role-based access control. GraphQL API with subscription support.",
-      tags: ["Node.js", "MongoDB", "GraphQL", "JWT"],
+        "Intelligent information retrieval system leveraging semantic search and vector embeddings. Processes lecture PDFs and enables natural language question answering through advanced text chunking techniques.",
+      tags: ["Python", "FastAPI", "ChromaDB", "Vector Embeddings"],
       github: "https://github.com/MahmoudMohamedAbdelgelil125",
     },
     {
-      name: "blog-platform-api",
+      name: "StockDB — Inventory System",
       description:
-        "RESTful blog platform backend with full-text search via Elasticsearch, media file management on S3, comment threading, tag system, and analytics endpoints.",
-      tags: ["Django", "DRF", "Elasticsearch", "AWS S3"],
+        "Enterprise-grade inventory management backend with comprehensive CRUD operations. Features robust input validation, error handling, and efficient database interactions through Entity Framework Core.",
+      tags: ["ASP.NET Core Web API", "SQL Server", "EF Core", "Validation"],
       github: "https://github.com/MahmoudMohamedAbdelgelil125",
     },
   ],
 
   experience: [
     {
-      title: "Backend Engineer",
-      company: "Software Company",
-      type: "Full-time",
-      period: "2023 — Present",
+      title: "Back End Developer",
+      company: "Limitless Labs Egypt",
+      type: "Part-time",
+      period: "Mar 2026 — Present",
       description:
-        "Designing and maintaining RESTful APIs serving thousands of daily requests. Optimizing database queries, reducing response times by 40%. Leading backend architecture decisions and code reviews for a team of 4 developers.",
+        "Contributed to backend development of a high-tech MVP at Limitless Labs Egypt, focusing on scalable architecture. Developed backend services using Python and Django, enhancing API response time by 15-25%. Implemented a real-time push notification system with Firebase Cloud Messaging for improved user engagement. Optimized PostgreSQL queries, achieving a 20-30% reduction in query execution time through efficient data modeling.",
     },
     {
-      title: "Junior Backend Developer",
-      company: "Tech Startup",
-      type: "Full-time",
-      period: "2022 — 2023",
-      description:
-        "Built and integrated third-party APIs for payment processing and notifications. Developed internal tooling for data reporting and automated pipeline tasks using Celery and RabbitMQ.",
-    },
-    {
-      title: "Backend Intern",
-      company: "Digital Agency",
+      title: "Backend Developer Intern",
+      company: "Telecom Egypt (WE)",
       type: "Internship",
-      period: "2021 — 2022",
+      period: "Jul 2025 — Sep 2025",
       description:
-        "Assisted in developing Django-based web applications. Learned REST API design, database schema modeling, and deployment workflows using Docker and Nginx.",
+        "Developed and maintained backend systems using ASP.NET Core and C#, delivering scalable services and RESTful APIs. Built and optimized RESTful APIs, enhancing application performance and reducing latency by 10-20%. Designed SQL Server database schemas and optimized queries for improved data retrieval efficiency. Collaborated within an Agile team to ensure reliable feature delivery through debugging, testing, and deployment cycles.",
     },
   ],
 
